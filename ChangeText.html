@@ -1,17 +1,19 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Change Text Example</title>
+    <title>Change Text Example</title>
+    <script>
+        function changeText() {
+            document.querySelector("#myElement p").textContent = "Hello there!";
+        }
+    </script>
 </head>
 <body>
+    <div id="myElement">
+        <p>Welcome to my website!</p>
+    </div>
 
-<div id="myElement">
-  <p id="myParagraph">Welcome to my website!</p>
-</div>
-
-<script>
-  document.getElementById("myParagraph").innerHTML = "Hello there!";
-</script>
-
+    <button onclick="changeText()">Click me</button>
 </body>
 </html>
+
